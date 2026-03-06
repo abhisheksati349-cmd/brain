@@ -1,0 +1,7 @@
+// This file will store user scorecards in simple text/tabular form.
+// Each entry: Name, Date, Depression, Anxiety, Distress, Language
+
+// Example format:
+// Name | Date | Depression | Anxiety | Distress | Language
+// John Doe | 2026-02-02 | 5 | 3 | 12 | en
+
